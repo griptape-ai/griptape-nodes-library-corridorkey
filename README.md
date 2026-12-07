@@ -208,7 +208,7 @@ Also investigated, separate from the two patches above: on some Apple Silicon Ma
 
 - [CorridorKey GitHub](https://github.com/nikopueringer/CorridorKey)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
